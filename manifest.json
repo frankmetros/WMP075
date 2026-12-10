@@ -1,0 +1,12 @@
+{
+  "name": "Reproductor · Mi música",
+  "short_name": "Reproductor",
+  "description": "Reproductor de música local con visualizaciones",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04070d",
+  "theme_color": "#0b1626",
+  "lang": "es"
+}
